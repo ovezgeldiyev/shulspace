@@ -1,0 +1,135 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+h1 {
+  font-weight: 700;
+  font-size: 49px;
+  line-height: 59px;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 51px;
+  &.big {
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 58px;
+  }
+}
+
+h3 {
+  font-weight: 400;
+  font-size: 33px;
+  line-height: 44px;
+}
+
+h4 {
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 30px;
+}
+
+p {
+  &.lg {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+  }
+  &.big {
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 29px;
+  }
+  &.sm {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+.main {
+  overflow: hidden;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-family: $mainFont;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  color: $white;
+  background: $primary;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  padding: 10px 30px;
+}
+// 1180px
+@include xlg-xxlg {
+  h2 {
+    &.big {
+      font-size: 40px;
+      line-height: 120%;
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 38px;
+    line-height: 120%;
+  }
+  h2 {
+    font-size: 34px;
+    line-height: 120%;
+    &.big {
+      font-size: 34px;
+      line-height: 120%;
+    }
+  }
+  h3 {
+    font-size: 26px;
+    line-height: 130%;
+  }
+  h4 {
+    font-size: 22px;
+    line-height: 120%;
+  }
+  body {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    font-size: 28px;
+  }
+  h2 {
+    font-size: 28px;
+    &.big {
+      font-size: 24px;
+    }
+  }
+  h3 {
+    font-size: 24px;
+  }
+  p {
+    &.lg {
+      font-size: 22px;
+      line-height: 28px;
+    }
+    &.big {
+      font-size: 20px;
+    }
+  }
+}
